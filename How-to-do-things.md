@@ -1,5 +1,7 @@
 # How to:
 
+Below are examples on how to do specific basic tasks on this website.
+
 ## Write a post
 
 Each post should be located in the `_posts` directory and follow the [proper Jekyll naming convention](https://jekyllrb.com/docs/posts/#creating-post-files).
