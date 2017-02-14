@@ -13,3 +13,5 @@ This site uses:
 `source` branch contains the website source code.
 
 `master` branch contains the generated website.
+
+# Mention AMP. Special plugins.
