@@ -9,5 +9,6 @@
   * [Write a post](https://github.com/aav7fl/aav7fl.github.io/wiki/How-to-do-things#write-a-post)
   * [Config Travis-CI](https://github.com/aav7fl/aav7fl.github.io/wiki/How-to-do-things#travis-ci)
   * [Test](https://github.com/aav7fl/aav7fl.github.io/wiki/How-to-do-things#test)
+* [Advanced Post Features](https://github.com/aav7fl/aav7fl.github.io/wiki/Advanced-Post-Features)
 * [Special Changes](https://github.com/aav7fl/aav7fl.github.io/wiki/Special-Changes)
 * [Known Issues](https://github.com/aav7fl/aav7fl.github.io/wiki/Known-Issues)
