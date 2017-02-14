@@ -7,6 +7,7 @@ From the root directory of the repository:
 1. Install RVM stable with ruby (RVM reload may be necessary):
 
   `\curl -sSL https://get.rvm.io | bash -s stable --ruby`
+
   `rvm install 2.2 --default`
 
 1. Install Bundler & Install Ruby Gem Dependency Files
@@ -18,10 +19,10 @@ From the root directory of the repository:
   `https://nodejs.org/en/download/package-manager/`
 
   In my case for Linux Mint
-  ```
-  curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
-  sudo apt-get install -y nodejs
-  ```
+  
+  `curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -`
+
+  `sudo apt-get install -y nodejs`
 
 1. NPM Dependencies
 
