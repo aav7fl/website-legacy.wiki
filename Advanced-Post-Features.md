@@ -41,8 +41,15 @@ If special control options are known for the embedded video player, they can be 
 
 ## Images
 
-Captions img+em tag css
-example with alt text.
+Images that are immediately followed by an em tag will be considered captions and shown as such with CSS.
+
+**Example:**
+
+`![Image alt text](/assets/img/2016/03/comparison.jpg)*This is a caption*`
+
+**Result:**
+
+![Example](https://cloud.githubusercontent.com/assets/3487107/22947387/cb4124d0-f2c8-11e6-9edb-30f63c64bce7.png)
 
 ## Post Frontmatter Tags
 
