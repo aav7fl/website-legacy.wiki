@@ -1,0 +1,58 @@
+# How to use things
+
+## Writing a post
+
+Each post should be located in the `_posts` directory and follow the [proper Jekyll naming convention](https://jekyllrb.com/docs/posts/#creating-post-files).
+
+The post Front Matter should contain the following for all dependencies:
+
+```
+---
+title: "PostTitle"
+date: "2017-01-04 5:37"
+dateModified: # "Will default to `date` if not specified"
+comments: true # Turn off or off comments for post
+image:
+  url: /assets/img/2017/01/banner.jpg
+  alt: Image Alt Text
+  height: 400
+  width: 700
+published: true # Whether to publish or not
+tag: "small project" # Tag used for Post Collating
+meta: "Meta text used for SEO/JSON-LD"
+---
+```
+
+## Travis-CI
+
+[Travis-CI](https://travis-ci.org/)
+
+Travis-CI pulls code from the main branch (`source`), builds the website, runs tests, [and if it passed] it pushes the generated `_site` directory to `master` for GH-Pages.
+
+Travis-CI setup was completed largely following a blog post from [Savas Labs](http://savaslabs.com/2016/10/25/deploy-jekyll-with-travis.html).
+
+- Looks for changes in the `source branch`
+- Builds the website
+- Runs all tests
+- If all tests pass
+  - it will deploy `_site` contents to the `master branch` (Which is my GH-PAGES branch).
+- Else
+  - it will fail the build, notify me, and not update the website/master branch.
+
+Travis-CI will check if all of my PRs will build before I am allowed to merge them with the `source branch`.
+
+Travis-CI script located in `_scripts/cibuild`
+
+## Tests
+
+To run RuboCop
+
+`$ rake rubocop`
+
+To run tests
+
+`$ rake test`
+
+To run all rake tasks
+
+`$ rake`
