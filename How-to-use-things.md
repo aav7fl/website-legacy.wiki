@@ -43,7 +43,7 @@ Travis-CI will check if all of my PRs will build before I am allowed to merge th
 
 Travis-CI script located in `_scripts/cibuild`
 
-## Tests
+## Testing
 
 To run RuboCop
 
