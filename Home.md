@@ -7,7 +7,7 @@ https://www.kyleniewiada.org/
 Features:
 - Mobile responsive
 - Uses modern HTML5 and CSS3
-- AMP validated ([Accelerated Mobile Pages](https://www.ampproject.org/))
+- **AMP validated** ([Accelerated Mobile Pages](https://www.ampproject.org/))
 - Ready for Travis continuous integration
 - Basic Testing
 
@@ -17,8 +17,8 @@ This site uses:
 - Ruby/Rake: Runs tests (i.e. RuboCop, HTML Proofer, amphtml-validator).
 - Node.js/gulp: Integrates browsersync for local development.
 
-`source` branch contains the website source code.
+---
+
+`source` [default] branch contains the website source code.
 
 `master` branch contains the generated website.
-
-# Mention AMP. Special plugins.
