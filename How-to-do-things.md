@@ -1,6 +1,6 @@
 # How to use things
 
-## Writing a post
+## Write a post
 
 Each post should be located in the `_posts` directory and follow the [proper Jekyll naming convention](https://jekyllrb.com/docs/posts/#creating-post-files).
 
@@ -43,7 +43,7 @@ Travis-CI will check if all of my PRs will build before I am allowed to merge th
 
 Travis-CI script located in `_scripts/cibuild`
 
-## Testing
+## Test
 
 To run RuboCop
 
