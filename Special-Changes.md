@@ -16,7 +16,10 @@ At the time of this writing, the Jekyll SEO Tag and Sitemap generator did not wo
 
 # title tag filter seo
 
-# CSS Preload/script
+## CSS Preload/script
+
+Someday I might be of to use `<link rel="preload">` when I call my noncritical CSS stylesheet. For now, [not enough browsers](http://caniuse.com/#feat=link-rel-preload) support it. So I have a JavaScript implementation in the footer to load it asynchronously. 
 
 ## Testing
 
+Most of my testing is done with Ruby, but the only official command line testing tool to validate AMP is a [node.js package](https://www.npmjs.com/package/amphtml-validator). To stay within Ruby, I launch a shell command that runs the node package on my AMP directory and pass along a failure if the test fails.
