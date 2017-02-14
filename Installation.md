@@ -1,3 +1,5 @@
+# Installation
+
 From the root directory of the repository:
 
 1. Install RVM stable with ruby (RVM reload may be necessary):
