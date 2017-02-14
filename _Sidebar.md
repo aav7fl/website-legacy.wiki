@@ -5,4 +5,7 @@
 * [Installation](https://github.com/aav7fl/aav7fl.github.io/wiki/Installation)
 * [Local Development](https://github.com/aav7fl/aav7fl.github.io/wiki/Local-Development)
 * [How to use things](https://github.com/aav7fl/aav7fl.github.io/wiki/How-to-use-things)
+  * [Writing a post](https://github.com/aav7fl/aav7fl.github.io/wiki/How-to-use-things#writing-a-post)
+  * [Travis-CI](https://github.com/aav7fl/aav7fl.github.io/wiki/How-to-use-things#travis-ci)
+  * [Testing](https://github.com/aav7fl/aav7fl.github.io/wiki/How-to-use-things#testing)
 * [Known Issues](https://github.com/aav7fl/aav7fl.github.io/wiki/Known-Issues)
