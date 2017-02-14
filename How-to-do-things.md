@@ -54,7 +54,7 @@ Testing features:
 
 ---
 
-**To run all tests**
+### To run all tests
 
 `$ rake test`
 
@@ -64,7 +64,7 @@ or
 
 >  `$ rake build` will build execute `bundle exec jekyll build` **twice**, because in a fresh deploy the images need to exist in the `_site` directory before `amp-jekyll` can use `Fastimage` to determine the image dimensions and generate the AMP webpages correctly. 
 
----
+### To run specific tests
 
 To run AMP Validator
 
