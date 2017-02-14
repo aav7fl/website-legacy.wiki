@@ -1,4 +1,4 @@
-# Installation
+# Install Guide
 
 From the root directory of the repository:
 
