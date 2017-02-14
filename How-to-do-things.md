@@ -1,4 +1,4 @@
-# How to use things
+# How to:
 
 ## Write a post
 
