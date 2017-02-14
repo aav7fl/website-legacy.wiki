@@ -39,6 +39,11 @@ For an embedded video file:
 
 If special control options are known for the embedded video player, they can be used in the `controls=` option above.
 
+## Images
+
+Captions img+em tag css
+example with alt text.
+
 ## Post Frontmatter Tags
 
 ### SEO
