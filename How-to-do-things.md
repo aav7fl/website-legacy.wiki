@@ -45,14 +45,35 @@ Travis-CI script located in `_scripts/cibuild`
 
 ## Test
 
-To run RuboCop
+Website testing uses Ruby/Rake (which executes a node.js package for the amp-validatior test).
 
-`$ rake rubocop`
+Testing features:
+- [RuboCop](https://github.com/bbatsov/rubocop): A Ruby static code analyzer, based on the community Ruby style guide. 
+- [HTML Proofer](https://github.com/gjtorikian/html-proofer): Test your rendered HTML files to make sure they're accurate.
+- [AMP Validator](https://www.npmjs.com/package/amp-validator): A command line tool for validating AMP HTML pages.
 
-To run tests
+---
+
+**To run all tests**
 
 `$ rake test`
 
-To run all rake tasks
+or 
 
-`$ rake`
+`$ rake` (which defaults to `$ rake test`)
+
+>  `$ rake build` will build execute `bundle exec jekyll build` **twice**, because in a fresh deploy the images need to exist in the `_site` directory before `amp-jekyll` can use `Fastimage` to determine the image dimensions and generate the AMP webpages correctly. 
+
+---
+
+To run AMP Validator
+
+`$ rake amp`
+
+To run HTML Proofer
+
+`$ rake html_proofer`
+
+To run RuboCop
+
+`$ rake rubocop`
