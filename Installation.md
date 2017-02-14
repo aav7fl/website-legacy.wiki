@@ -1,7 +1,3 @@
-# Installation
-
-These following steps *should* work to setup. But I might have missed something..
-
 From the root directory of the repository:
 
 1. Install RVM stable with ruby (RVM reload may be necessary):
