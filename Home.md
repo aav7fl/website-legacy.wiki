@@ -4,6 +4,13 @@
 
 https://www.kyleniewiada.org/
 
+Features:
+- Mobile responsive
+- Uses modern HTML5 and CSS3
+- AMP validated ([Accelerated Mobile Pages](https://www.ampproject.org/))
+- Ready for Travis continuous integration
+- Basic Testing
+
 This site uses:
 - Jekyll: Site-generator.
 - Travis-CI: Builds, tests, and deploys PR/Pushes on GitHub.
