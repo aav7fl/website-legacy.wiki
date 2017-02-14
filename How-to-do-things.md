@@ -11,7 +11,7 @@ The post Front Matter should contain the following for all dependencies:
 title: "PostTitle"
 date: "2017-01-04 5:37"
 dateModified: # "Will default to `date` if not specified"
-comments: true # Turn off or off comments for post
+comments: true # Turn on or off comments for post
 image:
   url: /assets/img/2017/01/banner.jpg
   alt: Image Alt Text
@@ -22,6 +22,8 @@ tag: "small project" # Tag used for Post Collating
 meta: "Meta text used for SEO/JSON-LD"
 ---
 ```
+
+`Image dimensions`,  `alt text`, `date`, and `dateModified` are used for the SEO tags and amp-jekyll generation. 
 
 ## Travis-CI
 
