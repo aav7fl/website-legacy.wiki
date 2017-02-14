@@ -1,4 +1,4 @@
-# Local Development
+# Developing Locally
 
 Launch Dev environment (Jekyll Server/Browser-Sync/Website) with `gulp`. Right now, `gulp` is really only used for BrowserSync on the local development. It isn't used for the final build until I see a better reason to use it.
 
