@@ -7,7 +7,11 @@
   -  Add `nofollow: true` to add `rel="nofollow"` to the footer link. 
 - `_data/navigation.yaml`: List of navigation links to display in the navigation header on each page. The first link should be the website author/brand which will link back to the homepage. The first link will not highlight when hovered.
 
+---
+
 - `_sass/__config.scss`: Change the primary/additional colors to the website theme, adjust the content breakpoints used in the media queries, alter padding used for general sections, adjust the maximum width for the main content, font type, etc.
+
+---
 
 - `_config.yml`: Adjust the main configuration settings for the Jekyll website. 
 - `.travis.yml`: Contains the configuration used by Travis-CI.
