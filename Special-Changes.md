@@ -14,7 +14,7 @@ I implement AMP ([Accelerated Mobile Pages](https://www.ampproject.org/)) into t
 
 ## Plugins
 
-At the time of this writing, the Jekyll SEO Tag and Sitemap generator did not work well with the AMP version of my website. I had to implement changes that would ignore certain paths for the sitemap generator, and include more metadata in the JSON-LD SEO Tag. These pull requests are being reviewed. For the time being, I am running modified versions of these plug-ins locally that include my changes.
+At the time of this writing, the Jekyll SEO Tag did not work well with the AMP version of my website. I had to include more metadata in the JSON-LD SEO Tag. The pull request is being reviewed. For the time being, I am running a modified version of the plug-in locally that include my changes.
 
 ## Video include/amp-check include
 
