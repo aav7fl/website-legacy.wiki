@@ -24,7 +24,7 @@ description: "Meta text used for SEO/JSON-LD"
 ---
 ```
 
-`Image dimensions`,  `alt text`, `date`, and `dateModified` are used for the SEO tags and amp-jekyll generation. 
+`Image dimensions`,  `alt text`, and `date` are used for the SEO tags and amp-jekyll generation. 
 
 ## Travis-CI
 
