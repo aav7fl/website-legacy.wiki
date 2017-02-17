@@ -15,10 +15,11 @@ date: "2017-01-04 5:37"
 dateModified: # "Will default to `date` if not specified"
 comments: true # Turn on or off comments for post
 image:
-  url: /assets/img/2017/01/banner.jpg
-  alt: Image Alt Text
-  height: 400
-  width: 700
+  default:
+    url: /assets/img/2017/01/banner.jpg
+    alt: Image Alt Text
+    height: 400
+    width: 700
 published: true # Whether to publish or not
 tag: "small project" # Tag used for Post Collating
 meta: "Meta text used for SEO/JSON-LD"
