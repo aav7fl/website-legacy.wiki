@@ -20,9 +20,8 @@ image:
     alt: Image Alt Text
     height: 400
     width: 700
-published: true # Whether to publish or not
 tag: "small project" # Tag used for Post Collating
-meta: "Meta text used for SEO/JSON-LD"
+description: "Meta text used for SEO/JSON-LD"
 ---
 ```
 
