@@ -11,8 +11,7 @@ The post Front Matter should contain the following for all dependencies:
 ```
 ---
 title: "PostTitle"
-date: "2017-01-04 5:37"
-dateModified: # "Will default to `date` if not specified"
+date: "2017-01-04 5:37" 
 comments: true # Turn on or off comments for post
 image:
   default:
