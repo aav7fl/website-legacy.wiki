@@ -66,7 +66,7 @@ or
 
 `$ rake` (which defaults to `$ rake test`)
 
->  `$ rake build` will build execute `bundle exec jekyll build` **twice**, because in a fresh deploy the images need to exist in the `_site` directory before `amp-jekyll` can use `Fastimage` to determine the image dimensions and generate the AMP webpages correctly. 
+>  `$ rake build` will build execute the build **twice**, because in a fresh deploy the images need to exist in the `_site` directory before `amp-jekyll` can use `Fastimage` to determine the image dimensions and generate the AMP webpages correctly. The output is suppressed on the first build to keep the console clean, and turned back on for the second build.
 
 ### To run specific tests
 
