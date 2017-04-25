@@ -14,7 +14,7 @@ Features:
 This site uses:
 - Jekyll: Site-generator.
 - Travis-CI: Builds, tests, and deploys PR/Pushes on GitHub.
-- Ruby/Rake: Runs tests (i.e. RuboCop, HTML Proofer, amphtml-validator).
+- Ruby/Rake: Runs tests (i.e. RuboCop, HTML Proofer, amphtml-validator, rspec Google structured data testing tool).
 - Node.js/gulp: Integrates browsersync for local development.
 
 ---
