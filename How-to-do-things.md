@@ -55,7 +55,7 @@ Testing features:
 - [RuboCop](https://github.com/bbatsov/rubocop): A Ruby static code analyzer, based on the community Ruby style guide. 
 - [HTML Proofer](https://github.com/gjtorikian/html-proofer): Test your rendered HTML files to make sure they're accurate.
 - [AMP Validator](https://www.npmjs.com/package/amp-validator): A command line tool for validating AMP HTML pages.
-- [Google Structured Data Testing Tool](https://search.google.com/structured-data/testing-tool/u/0/): A service used to validate the SEO JSON-LD found on each valid webpage.
+- [Google Structured Data Testing Tool](https://search.google.com/structured-data/testing-tool/u/0/): A service used to validate the SEO JSON-LD found on each valid webpage using RSpec.
 
 ---
 
