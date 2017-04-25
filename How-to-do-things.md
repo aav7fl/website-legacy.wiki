@@ -87,3 +87,7 @@ To run RuboCop
 To run Google Structured Data Testing Tool
 
 `$ rake json`
+
+## Favicons
+
+Favicon sets (like Apple-Touch-Icon) were added using [RealFaviconGenerator](https://realfavicongenerator.net/)
