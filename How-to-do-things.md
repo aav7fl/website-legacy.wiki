@@ -24,6 +24,7 @@ description: "Meta text used for SEO/JSON-LD"
 ```
 
 `Image dimensions` and `date` are used for the SEO tags and amp-jekyll generation. 
+
 `alt` (image alt) tags are not a valid JSON-LD attribute; It is placed outside of the image object or else it interferes with JSON-LD SEO image object generation.
 
 ## Travis-CI
