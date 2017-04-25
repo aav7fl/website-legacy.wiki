@@ -14,17 +14,17 @@ title: "PostTitle"
 date: "2017-01-04 5:37" 
 comments: true # Turn on or off comments for post
 image:
-  default:
-    url: /assets/img/2017/01/banner.jpg
-    alt: Image Alt Text
-    height: 400
-    width: 700
+  path: /assets/img/2017/01/banner.jpg
+  height: 400
+  width: 700
+alt: Image Alt Text 
 tag: "small project" # Tag used for Post Collating
 description: "Meta text used for SEO/JSON-LD"
 ---
 ```
 
-`Image dimensions`,  `alt text`, and `date` are used for the SEO tags and amp-jekyll generation. 
+`Image dimensions` and `date` are used for the SEO tags and amp-jekyll generation. 
+`alt` (image alt) tags are not a valid JSON-LD attribute; It is placed outside of the image object or else it interferes with JSON-LD SEO image object generation.
 
 ## Travis-CI
 
@@ -55,6 +55,7 @@ Testing features:
 - [RuboCop](https://github.com/bbatsov/rubocop): A Ruby static code analyzer, based on the community Ruby style guide. 
 - [HTML Proofer](https://github.com/gjtorikian/html-proofer): Test your rendered HTML files to make sure they're accurate.
 - [AMP Validator](https://www.npmjs.com/package/amp-validator): A command line tool for validating AMP HTML pages.
+- [Google Structured Data Testing Tool](https://search.google.com/structured-data/testing-tool/u/0/): A service used to validate the SEO JSON-LD found on each valid webpage.
 
 ---
 
@@ -81,3 +82,7 @@ To run HTML Proofer
 To run RuboCop
 
 `$ rake rubocop`
+
+To run Google Structured Data Testing Tool
+
+`$ rake json`
