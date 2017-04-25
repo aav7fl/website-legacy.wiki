@@ -12,10 +12,6 @@ A [setup guide](https://blog.cloudflare.com/secure-and-fast-github-pages-with-cl
 
 I implement AMP ([Accelerated Mobile Pages](https://www.ampproject.org/)) into the website blog pages using [amp-jekyll](https://github.com/juusaw/amp-jekyll) to make the website more mobile friendly. It also requires a special layout, and special CSS to make everything fit within the official guidelines.
 
-## Plugins
-
-At the time of this writing, the Jekyll SEO Tag did not work well with the AMP version of my website. I had to include more metadata in the JSON-LD SEO Tag. The pull request is being reviewed. For the time being, I am running a modified version of the plug-in locally that include my changes.
-
 ## Video include/amp-check include
 
 I've implemented two special `includes` to handle situations that would interfere with the AMP layout.
@@ -34,7 +30,7 @@ Implementation can be viewed under [Advanced Post Features](https://github.com/a
 
 >  i.e. Adding the page number with paginator onto the title tag, the `SEO Tag` will create a duplicate `<title>` tag that not desired. 
 
-This include will remove the `<title>` tag (or any specified tag inside of this file) listed inside of the generated `SEO Tag`.
+This `include` will remove the `<title>` tag (or any specified tag inside of this file) listed inside of the generated `SEO Tag`.
 
 ## CSS Preload/script
 
